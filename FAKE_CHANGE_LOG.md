@@ -99,3 +99,4 @@
 2017-08-07 11:01:27 +0000 - improve function
 2017-08-08 09:04:42 +0000 - update docs
 2017-08-08 14:49:25 +0000 - improve function
+2017-08-08 09:42:42 +0000 - refactor module
